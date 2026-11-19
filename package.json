@@ -8,12 +8,13 @@
     "dev": "tsx watch src/server.ts",
     "build": "tsc --noEmit",
     "start": "tsx src/server.ts",
-    "test": "node --test"
+    "test": "node --import tsx --test test/*.test.ts"
   },
   "dependencies": {
-    "@fastify/cors": "^9.0.1",
-    "fastify": "^4.28.1",
-    "zod": "^3.23.8"
+    "@anthropic-ai/sdk": "^1.10.0",
+    "@fastify/cors": "^11.4.3",
+    "fastify": "^5.12.8",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^20.14.10",
